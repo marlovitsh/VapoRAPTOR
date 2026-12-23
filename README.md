@@ -22,7 +22,7 @@ The six built-in languages and 31 installable packs cover 31 languages including
 | [Български](languages/community/VapoRAPTOR-bg.json) | bg | Download |
 | [Čeština](languages/community/VapoRAPTOR-cs.json) | cs | Download |
 | [Dansk](languages/community/VapoRAPTOR-da.json) | da | Download |
-| [Deutsch (Österreich)](languages/community/VapoRAPTOR-de-AT.json) | de-AT | Download |
+| [Deutsch (Österreichisch)](languages/community/VapoRAPTOR-de-AT.json) | de-AT | Download |
 | [Deutsch (Schweiz)](languages/community/VapoRAPTOR-de-CH.json) | de-CH | Download |
 | [Deutsch (Deutschland)](languages/community/VapoRAPTOR-de-DE.json) | de-DE | Download |
 | [Ελληνικά](languages/community/VapoRAPTOR-el.json) | el | Download |
@@ -33,12 +33,12 @@ The six built-in languages and 31 installable packs cover 31 languages including
 | [Bahasa Indonesia](languages/community/VapoRAPTOR-id.json) | id | Download |
 | [日本語](languages/community/VapoRAPTOR-ja.json) | ja | Download |
 | [한국어](languages/community/VapoRAPTOR-ko.json) | ko | Download |
-| [Norsk bokmål](languages/community/VapoRAPTOR-nb.json) | nb | Download |
+| [Norsk (bokmål)](languages/community/VapoRAPTOR-nb.json) | nb | Download |
 | [Nederlands (België)](languages/community/VapoRAPTOR-nl-BE.json) | nl-BE | Download |
 | [Nederlands (Nederland)](languages/community/VapoRAPTOR-nl-NL.json) | nl-NL | Download |
 | [Polski](languages/community/VapoRAPTOR-pl.json) | pl | Download |
 | [Português (Brasil)](languages/community/VapoRAPTOR-pt-BR.json) | pt-BR | Download |
-| [Português (Portugal)](languages/community/VapoRAPTOR-pt-PT.json) | pt-PT | Download |
+| [Português (europeu)](languages/community/VapoRAPTOR-pt-PT.json) | pt-PT | Download |
 | [Română](languages/community/VapoRAPTOR-ro.json) | ro | Download |
 | [Slovenčina](languages/community/VapoRAPTOR-sk.json) | sk | Download |
 | [Svenska](languages/community/VapoRAPTOR-sv.json) | sv | Download |
@@ -47,12 +47,14 @@ The six built-in languages and 31 installable packs cover 31 languages including
 | [Türkçe](languages/community/VapoRAPTOR-tr.json) | tr | Download |
 | [Українська](languages/community/VapoRAPTOR-uk.json) | uk | Download |
 | [Tiếng Việt](languages/community/VapoRAPTOR-vi.json) | vi | Download |
-| [简体中文](languages/community/VapoRAPTOR-zh-Hans.json) | zh-Hans | Download |
-| [繁體中文](languages/community/VapoRAPTOR-zh-Hant.json) | zh-Hant | Download |
+| [中文 (简体)](languages/community/VapoRAPTOR-zh-Hans.json) | zh-Hans | Download |
+| [中文 (繁體)](languages/community/VapoRAPTOR-zh-Hant.json) | zh-Hant | Download |
 
 If an older local import such as the partial Brazilian Portuguese example is installed, back up any edits before removing it. Then select the online pack and save again.
 
 The experimental Klingon pack uses Latin script. Capitalization and apostrophes matter. Many flavour labels retain their English product names. Klingon terminology and grammar need community review.
+
+Built-in **Deutsch** uses Swiss Standard German spelling. **Deutsch (Schweiz)** is a separate downloadable variant, not a dialect translation. Regional names follow the base language in parentheses.
 
 ## Contribute
 
