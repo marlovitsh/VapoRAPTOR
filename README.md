@@ -4,7 +4,7 @@
 
 ## Install in the browser simulator
 
-Save a community JSON file locally. Under **Options → Language**, press **+** and select the file. The language becomes active immediately. Switch languages using the globe under Options. The counter shows translated entries and the number using English fallback. Installed packs are stored in this browser, separately from recipe backups. Device firmware installation is not yet available.
+In the simulator, open **Options → Languages from GitHub** and select **Install**. This uses your browser connection independently of the simulated Wi-Fi controls. For offline import, save a community JSON file locally. Under **Options → Language**, press **+** and select the file. The language becomes active immediately. Switch languages using the globe under Options. The counter shows translated entries and the number using English fallback. Installed packs are stored in this browser, separately from recipe backups. Device firmware installation is not yet available.
 
 ## Contribute
 
