@@ -8,7 +8,7 @@ In the simulator, open **Options → Language → +**, check the desired languag
 
 ## Language catalogue
 
-The six built-in languages and 30 installable packs cover 30 languages including regional and script variants. Each pack contains 401 entries. English is the fallback. The new translations are AI-generated drafts checked for import compatibility. Native review and on-device layout testing are pending.
+The six built-in languages and 31 installable packs cover 31 languages including regional and script variants. Each pack contains 401 entries. English is the fallback. The new translations are AI-generated drafts checked for import compatibility. Native review and on-device layout testing are pending.
 
 | Language | Code | Type |
 | --- | --- | --- |
@@ -43,6 +43,7 @@ The six built-in languages and 30 installable packs cover 30 languages including
 | [Slovenčina](languages/community/VapoRAPTOR-sk.json) | sk | Download |
 | [Svenska](languages/community/VapoRAPTOR-sv.json) | sv | Download |
 | [ไทย](languages/community/VapoRAPTOR-th.json) | th | Download |
+| [tlhIngan Hol](languages/community/VapoRAPTOR-tlh.json) | tlh | Download · experimental |
 | [Türkçe](languages/community/VapoRAPTOR-tr.json) | tr | Download |
 | [Українська](languages/community/VapoRAPTOR-uk.json) | uk | Download |
 | [Tiếng Việt](languages/community/VapoRAPTOR-vi.json) | vi | Download |
@@ -50,6 +51,8 @@ The six built-in languages and 30 installable packs cover 30 languages including
 | [繁體中文](languages/community/VapoRAPTOR-zh-Hant.json) | zh-Hant | Download |
 
 If an older local import such as the partial Brazilian Portuguese example is installed, back up any edits before removing it. Then select the online pack and save again.
+
+The experimental Klingon pack uses Latin script. Capitalization and apostrophes matter. Many flavour labels retain their English product names. Klingon terminology and grammar need community review.
 
 ## Contribute
 
