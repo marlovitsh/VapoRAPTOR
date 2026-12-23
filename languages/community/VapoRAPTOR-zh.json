@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "language": "zh-Hans",
-  "name": "中文 (简体)",
+  "language": "zh",
+  "name": "中文",
   "direction": "ltr",
   "translations": {
     "Neue Sprache erstellen": "创建语言",

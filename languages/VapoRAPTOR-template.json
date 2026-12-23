@@ -3,7 +3,7 @@
   "language": "",
   "name": "",
   "direction": "ltr",
-  "instructions": "Translate the English values in translations to the requested language. Keep all German keys and @ placeholders in order. Use short display labels. Set language to a canonical BCP 47 tag, name to the native language name and direction to ltr or rtl. Leave English fallback entries blank if unsure. Return only JSON.",
+  "instructions": "Translate the English values in translations to the requested language. Keep all German keys and @ placeholders in order. Use short display labels. Set language to a base language code without region or script, name to the native language name and direction to ltr or rtl. Leave English fallback entries blank if unsure. Return only JSON.",
   "translations": {
     "Neue Sprache erstellen": "Create a language",
     "Sprachname": "Language name",
