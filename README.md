@@ -1,10 +1,55 @@
 # VapoRAPTOR languages
 
-[Download the translation template](https://raw.githubusercontent.com/marlovitsh/VapoRAPTOR/main/languages/VapoRAPTOR-template.json) or try the [partial Brazilian Portuguese example](https://raw.githubusercontent.com/marlovitsh/VapoRAPTOR/main/languages/community/VapoRAPTOR-pt-BR.json).
+[Download the translation template](https://raw.githubusercontent.com/marlovitsh/VapoRAPTOR/main/languages/VapoRAPTOR-template.json) or try the [Brazilian Portuguese pack](https://raw.githubusercontent.com/marlovitsh/VapoRAPTOR/main/languages/community/VapoRAPTOR-pt-BR.json).
 
 ## Install in the browser simulator
 
 In the simulator, open **Options → Language → +**, check the desired languages and press the save icon. Refresh reloads the list. Built-in languages stay checked. A laptop icon with a check mark after the language name identifies local imports and older packs with unknown origin. Unchecking a pack removes it after confirmation. This uses your browser connection independently of the simulated Wi-Fi controls. For offline import, save a community JSON file locally. Under **Options → Language**, press **+** twice, select **Import file**, choose the file and save. To create a new local pack instead, enter its native name, BCP 47 code, direction and translation of “Language”, then add and save it. Export the template to complete the remaining translations. The language becomes active immediately. Switch languages using the globe under Options. The counter shows translated entries and the number using English fallback. Installed packs are stored in this browser, separately from recipe backups. Device firmware installation is not yet available.
+
+## Language catalogue
+
+The six built-in languages and 30 installable packs cover 30 languages including regional and script variants. Each pack contains 401 entries. English is the fallback. The new translations are AI-generated drafts checked for import compatibility. Native review and on-device layout testing are pending.
+
+| Language | Code | Type |
+| --- | --- | --- |
+| [Deutsch](languages/VapoRAPTOR-de.json) | de | Built-in |
+| [English](languages/VapoRAPTOR-en.json) | en | Built-in |
+| [Español](languages/VapoRAPTOR-es.json) | es | Built-in |
+| [Français](languages/VapoRAPTOR-fr.json) | fr | Built-in |
+| [Italiano](languages/VapoRAPTOR-it.json) | it | Built-in |
+| [Русский](languages/VapoRAPTOR-ru.json) | ru | Built-in |
+| [العربية](languages/community/VapoRAPTOR-ar.json) | ar | Download · RTL |
+| [Български](languages/community/VapoRAPTOR-bg.json) | bg | Download |
+| [Čeština](languages/community/VapoRAPTOR-cs.json) | cs | Download |
+| [Dansk](languages/community/VapoRAPTOR-da.json) | da | Download |
+| [Deutsch (Österreich)](languages/community/VapoRAPTOR-de-AT.json) | de-AT | Download |
+| [Deutsch (Schweiz)](languages/community/VapoRAPTOR-de-CH.json) | de-CH | Download |
+| [Deutsch (Deutschland)](languages/community/VapoRAPTOR-de-DE.json) | de-DE | Download |
+| [Ελληνικά](languages/community/VapoRAPTOR-el.json) | el | Download |
+| [فارسی](languages/community/VapoRAPTOR-fa.json) | fa | Download · RTL |
+| [Suomi](languages/community/VapoRAPTOR-fi.json) | fi | Download |
+| [עברית](languages/community/VapoRAPTOR-he.json) | he | Download · RTL |
+| [Magyar](languages/community/VapoRAPTOR-hu.json) | hu | Download |
+| [Bahasa Indonesia](languages/community/VapoRAPTOR-id.json) | id | Download |
+| [日本語](languages/community/VapoRAPTOR-ja.json) | ja | Download |
+| [한국어](languages/community/VapoRAPTOR-ko.json) | ko | Download |
+| [Norsk bokmål](languages/community/VapoRAPTOR-nb.json) | nb | Download |
+| [Nederlands (België)](languages/community/VapoRAPTOR-nl-BE.json) | nl-BE | Download |
+| [Nederlands (Nederland)](languages/community/VapoRAPTOR-nl-NL.json) | nl-NL | Download |
+| [Polski](languages/community/VapoRAPTOR-pl.json) | pl | Download |
+| [Português (Brasil)](languages/community/VapoRAPTOR-pt-BR.json) | pt-BR | Download |
+| [Português (Portugal)](languages/community/VapoRAPTOR-pt-PT.json) | pt-PT | Download |
+| [Română](languages/community/VapoRAPTOR-ro.json) | ro | Download |
+| [Slovenčina](languages/community/VapoRAPTOR-sk.json) | sk | Download |
+| [Svenska](languages/community/VapoRAPTOR-sv.json) | sv | Download |
+| [ไทย](languages/community/VapoRAPTOR-th.json) | th | Download |
+| [Türkçe](languages/community/VapoRAPTOR-tr.json) | tr | Download |
+| [Українська](languages/community/VapoRAPTOR-uk.json) | uk | Download |
+| [Tiếng Việt](languages/community/VapoRAPTOR-vi.json) | vi | Download |
+| [简体中文](languages/community/VapoRAPTOR-zh-Hans.json) | zh-Hans | Download |
+| [繁體中文](languages/community/VapoRAPTOR-zh-Hant.json) | zh-Hant | Download |
+
+If an older local import such as the partial Brazilian Portuguese example is installed, back up any edits before removing it. Then select the online pack and save again.
 
 ## Contribute
 
