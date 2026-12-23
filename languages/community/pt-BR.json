@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "language": "pt-BR",
+  "name": "Português (Brasil)",
+  "direction": "ltr",
+  "translations": {
+    "Sprache": "Idioma",
+    "Rezepte": "Receitas",
+    "Aromen": "Aromas",
+    "Tanks": "Tanques",
+    "Gruppen": "Grupos",
+    "Optionen": "Opções",
+    "Test": "Teste",
+    "Abbrechen": "Cancelar",
+    "Speichern": "Salvar",
+    "Schliessen": "Fechar",
+    "Helligkeit": "Brilho",
+    "Beleuchtung": "Iluminação",
+    "Lichttest": "Teste de luz",
+    "Gerätevorschau": "Prévia do dispositivo",
+    "Sprachpakete": "Pacotes de idiomas",
+    "Sprache hinzufügen": "Adicionar idioma",
+    "Vorlage exportieren": "Exportar modelo",
+    "Löschen": "Excluir"
+  }
+}
