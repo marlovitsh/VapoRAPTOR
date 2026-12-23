@@ -8,7 +8,7 @@ In the simulator, open **Options → Language → +**, check the desired languag
 
 ## Language catalogue
 
-The six built-in languages and 31 installable packs cover 31 languages including regional and script variants. Each pack contains 401 entries. English is the fallback. The new translations are AI-generated drafts checked for import compatibility. Native review and on-device layout testing are pending.
+The six built-in languages and 32 installable packs cover 32 languages including regional and script variants. Each pack contains 401 entries. English is the fallback. The new translations are AI-generated drafts checked for import compatibility. Native review and on-device layout testing are pending.
 
 | Language | Code | Type |
 | --- | --- | --- |
@@ -39,6 +39,7 @@ The six built-in languages and 31 installable packs cover 31 languages including
 | [Polski](languages/community/VapoRAPTOR-pl.json) | pl | Download |
 | [Português (Brasil)](languages/community/VapoRAPTOR-pt-BR.json) | pt-BR | Download |
 | [Português (europeu)](languages/community/VapoRAPTOR-pt-PT.json) | pt-PT | Download |
+| [Quenya](languages/community/VapoRAPTOR-qya.json) | qya | Download · experimental |
 | [Română](languages/community/VapoRAPTOR-ro.json) | ro | Download |
 | [Slovenčina](languages/community/VapoRAPTOR-sk.json) | sk | Download |
 | [Svenska](languages/community/VapoRAPTOR-sv.json) | sv | Download |
@@ -55,6 +56,8 @@ If an older local import such as the partial Brazilian Portuguese example is ins
 The experimental Klingon pack uses Latin script. Capitalization and apostrophes matter. Many flavour labels retain their English product names. Klingon terminology and grammar need community review.
 
 Built-in **Deutsch** uses Swiss Standard German spelling. **Deutsch (Schweiz)** is a separate downloadable variant, not a dialect translation. Regional names follow the base language in parentheses.
+
+Quenya uses Latin script and experimental Neo-Quenya terminology for modern controls. Many flavour labels retain their product names. Linguistic review is welcome.
 
 ## Contribute
 
