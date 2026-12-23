@@ -5,6 +5,13 @@
   "direction": "ltr",
   "instructions": "Translate the English values in translations to the requested language. Keep all German keys and @ placeholders in order. Use short display labels. Set language to a canonical BCP 47 tag, name to the native language name and direction to ltr or rtl. Leave English fallback entries blank if unsure. Return only JSON.",
   "translations": {
+    "Neue Sprache erstellen": "Create a language",
+    "Sprachname": "Language name",
+    "Sprachcode": "Language code",
+    "Schreibrichtung": "Text direction",
+    "Datei importieren": "Import file",
+    "Sprachcode bereits vorhanden": "Language code already exists",
+    "«Sprache» übersetzen": "Translate “Language”",
     "WLAN": "Wi-Fi",
     "WLAN einrichten": "Set up Wi-Fi",
     "Getrennt": "Disconnected",

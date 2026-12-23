@@ -4,6 +4,13 @@
   "name": "English",
   "direction": "ltr",
   "translations": {
+    "Neue Sprache erstellen": "Create a language",
+    "Sprachname": "Language name",
+    "Sprachcode": "Language code",
+    "Schreibrichtung": "Text direction",
+    "Datei importieren": "Import file",
+    "Sprachcode bereits vorhanden": "Language code already exists",
+    "«Sprache» übersetzen": "Translate “Language”",
     "WLAN": "Wi-Fi",
     "WLAN einrichten": "Set up Wi-Fi",
     "Getrennt": "Disconnected",

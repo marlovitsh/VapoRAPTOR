@@ -4,6 +4,13 @@
   "name": "Italiano",
   "direction": "ltr",
   "translations": {
+    "Neue Sprache erstellen": "Crea lingua",
+    "Sprachname": "Nome lingua",
+    "Sprachcode": "Codice lingua",
+    "Schreibrichtung": "Direzione testo",
+    "Datei importieren": "Importa file",
+    "Sprachcode bereits vorhanden": "Codice già presente",
+    "«Sprache» übersetzen": "Traduci “Lingua”",
     "WLAN": "Wi-Fi",
     "WLAN einrichten": "Configura Wi-Fi",
     "Getrennt": "Disconnesso",

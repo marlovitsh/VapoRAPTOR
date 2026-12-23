@@ -4,6 +4,13 @@
   "name": "Français",
   "direction": "ltr",
   "translations": {
+    "Neue Sprache erstellen": "Créer une langue",
+    "Sprachname": "Nom de la langue",
+    "Sprachcode": "Code de langue",
+    "Schreibrichtung": "Sens du texte",
+    "Datei importieren": "Importer un fichier",
+    "Sprachcode bereits vorhanden": "Code déjà utilisé",
+    "«Sprache» übersetzen": "Traduire « Langue »",
     "WLAN": "Wi-Fi",
     "WLAN einrichten": "Configurer le Wi-Fi",
     "Getrennt": "Déconnecté",

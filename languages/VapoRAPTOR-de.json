@@ -4,6 +4,13 @@
   "name": "Deutsch",
   "direction": "ltr",
   "translations": {
+    "Neue Sprache erstellen": "Neue Sprache erstellen",
+    "Sprachname": "Sprachname",
+    "Sprachcode": "Sprachcode",
+    "Schreibrichtung": "Schreibrichtung",
+    "Datei importieren": "Datei importieren",
+    "Sprachcode bereits vorhanden": "Sprachcode bereits vorhanden",
+    "«Sprache» übersetzen": "«Sprache» übersetzen",
     "WLAN": "WLAN",
     "WLAN einrichten": "WLAN einrichten",
     "Getrennt": "Getrennt",

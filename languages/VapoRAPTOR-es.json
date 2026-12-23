@@ -4,6 +4,13 @@
   "name": "Español",
   "direction": "ltr",
   "translations": {
+    "Neue Sprache erstellen": "Crear idioma",
+    "Sprachname": "Nombre del idioma",
+    "Sprachcode": "Código de idioma",
+    "Schreibrichtung": "Dirección del texto",
+    "Datei importieren": "Importar archivo",
+    "Sprachcode bereits vorhanden": "Código ya utilizado",
+    "«Sprache» übersetzen": "Traducir «Idioma»",
     "WLAN": "Wi-Fi",
     "WLAN einrichten": "Configurar wifi",
     "Getrennt": "Desconectado",

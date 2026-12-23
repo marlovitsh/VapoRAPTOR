@@ -4,6 +4,13 @@
   "name": "Русский",
   "direction": "ltr",
   "translations": {
+    "Neue Sprache erstellen": "Создать язык",
+    "Sprachname": "Название языка",
+    "Sprachcode": "Код языка",
+    "Schreibrichtung": "Направление текста",
+    "Datei importieren": "Импорт файла",
+    "Sprachcode bereits vorhanden": "Код уже существует",
+    "«Sprache» übersetzen": "Перевод слова «Язык»",
     "WLAN": "Wi-Fi",
     "WLAN einrichten": "Настроить Wi-Fi",
     "Getrennt": "Отключено",
