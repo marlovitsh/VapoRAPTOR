@@ -1,0 +1,167 @@
+{
+  "version": 1,
+  "recipes": [
+    {
+      "id": "citrus-garden",
+      "name": "Zitrusgarten",
+      "groups": [
+        "Bar Zürich",
+        "Signature Cocktails",
+        "Zitrus & Kräuter"
+      ],
+      "mix": {
+        "fb-italian-lemon": 35,
+        "fb-rosemary": 15,
+        "fb-grapefruit": 20
+      },
+      "air": 30,
+      "flow": 65,
+      "ms": 3500
+    },
+    {
+      "id": "berry-rose",
+      "name": "Beeren & Rose",
+      "groups": [
+        "Bartender Marco",
+        "Blüten & Beeren"
+      ],
+      "mix": {
+        "fb-mixed-berry": 45,
+        "fb-rose": 10,
+        "fb-vanilla": 15
+      },
+      "air": 30,
+      "flow": 55,
+      "ms": 3000
+    },
+    {
+      "id": "island",
+      "name": "Inselabend",
+      "groups": [
+        "Bar Zürich",
+        "Tropisch"
+      ],
+      "mix": {
+        "fb-pineapple": 35,
+        "fb-coconut": 20,
+        "fb-passionfruit": 15
+      },
+      "air": 30,
+      "flow": 60,
+      "ms": 3500
+    },
+    {
+      "id": "mint-ginger",
+      "name": "Minze & Ingwer",
+      "groups": [
+        "Bartender Marco",
+        "Zitrus & Kräuter"
+      ],
+      "mix": {
+        "fb-garden-mint": 30,
+        "fb-ginger": 15,
+        "fb-lemongrass": 20
+      },
+      "air": 35,
+      "flow": 60,
+      "ms": 3000
+    },
+    {
+      "id": "oak-vanilla",
+      "name": "Eiche & Vanille",
+      "groups": [
+        "Signature Cocktails",
+        "Rauch & Holz"
+      ],
+      "mix": {
+        "fb-smoked-oak": 15,
+        "fb-vanilla": 35,
+        "fb-cinnamon": 10
+      },
+      "air": 40,
+      "flow": 60,
+      "ms": 4000
+    },
+    {
+      "id": "coffee-toffee",
+      "name": "Kaffee & Toffee",
+      "groups": [
+        "Bartender Marco",
+        "Dessert"
+      ],
+      "mix": {
+        "chef-coffee": 40,
+        "chef-caramel-toffee": 20,
+        "chef-bourbon-vanilla": 10
+      },
+      "air": 30,
+      "flow": 60,
+      "ms": 3500
+    },
+    {
+      "id": "lychee",
+      "name": "Litschi & Lavendel",
+      "groups": [
+        "Blüten & Beeren",
+        "Tropisch"
+      ],
+      "mix": {
+        "fb-lychee": 45,
+        "fb-lavender": 10
+      },
+      "air": 45,
+      "flow": 55,
+      "ms": 3000
+    },
+    {
+      "id": "cherrywood",
+      "name": "Kirschholz & Kaffee",
+      "groups": [
+        "Bar Zürich",
+        "Rauch & Holz",
+        "Dessert"
+      ],
+      "mix": {
+        "fb-smoked-cherrywood": 15,
+        "fb-coffee": 35,
+        "fb-vanilla": 15
+      },
+      "air": 35,
+      "flow": 65,
+      "ms": 3500
+    },
+    {
+      "id": "peach",
+      "name": "Pfirsich & Melone",
+      "groups": [
+        "Bar Zürich",
+        "Tropisch"
+      ],
+      "mix": {
+        "chef-peach": 40,
+        "chef-melon": 20
+      },
+      "air": 40,
+      "flow": 55,
+      "ms": 3000
+    },
+    {
+      "id": "four",
+      "name": "Vier Jahreszeiten",
+      "groups": [
+        "Signature Cocktails",
+        "Blüten & Beeren",
+        "Zitrus & Kräuter"
+      ],
+      "mix": {
+        "fb-bergamot": 20,
+        "fb-strawberry": 25,
+        "fb-garden-mint": 10,
+        "fb-vanilla": 10
+      },
+      "air": 35,
+      "flow": 65,
+      "ms": 4000
+    }
+  ]
+}
