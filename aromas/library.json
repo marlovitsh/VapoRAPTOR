@@ -1,0 +1,323 @@
+{
+  "version": 1,
+  "checked": "2026-12-24",
+  "manufacturers": [
+    {
+      "name": "100%Chef",
+      "source": "https://100x100chef.com/shop/en/474-aromas",
+      "productLines": [
+        {
+          "line": "007 Flavour · Aromatic Flavour",
+          "format": "refill",
+          "volumeMl": 10,
+          "products": [
+            {
+              "id": "chef-bitter-almond",
+              "name": "Bitter Almond",
+              "nameDe": "Bittermandel"
+            },
+            {
+              "id": "chef-bourbon-vanilla",
+              "name": "Bourbon Vanilla",
+              "nameDe": "Bourbonvanille"
+            },
+            {
+              "id": "chef-caramel-toffee",
+              "name": "Caramel Toffee",
+              "nameDe": "Karamell-Toffee"
+            },
+            {
+              "id": "chef-coffee",
+              "name": "Coffee",
+              "nameDe": "Kaffee"
+            },
+            {
+              "id": "chef-dark-chocolate",
+              "name": "Dark Chocolate",
+              "nameDe": "Dunkle Schokolade"
+            },
+            {
+              "id": "chef-gin",
+              "name": "Gin",
+              "nameDe": "Gin"
+            },
+            {
+              "id": "chef-licorice",
+              "name": "Licorice",
+              "nameDe": "Lakritz"
+            },
+            {
+              "id": "chef-lime-lemon",
+              "name": "Lime Lemon",
+              "nameDe": "Limette-Zitrone"
+            },
+            {
+              "id": "chef-melon",
+              "name": "Melon",
+              "nameDe": "Melone"
+            },
+            {
+              "id": "chef-peach",
+              "name": "Peach",
+              "nameDe": "Pfirsich"
+            },
+            {
+              "id": "chef-peanut",
+              "name": "Peanut",
+              "nameDe": "Erdnuss"
+            },
+            {
+              "id": "chef-pina-colada",
+              "name": "Pina Colada",
+              "nameDe": "Piña Colada"
+            },
+            {
+              "id": "chef-rose",
+              "name": "Rose",
+              "nameDe": "Rose"
+            },
+            {
+              "id": "chef-smoke",
+              "name": "Smoke",
+              "nameDe": "Rauch"
+            },
+            {
+              "id": "chef-strawberry",
+              "name": "Strawberry",
+              "nameDe": "Erdbeere"
+            },
+            {
+              "id": "chef-tropical-fruits",
+              "name": "Tropical Fruits",
+              "nameDe": "Tropenfrüchte"
+            },
+            {
+              "id": "chef-truffle",
+              "name": "Truffle",
+              "nameDe": "Trüffel"
+            },
+            {
+              "id": "chef-whisky",
+              "name": "Whisky",
+              "nameDe": "Whisky"
+            },
+            {
+              "id": "chef-yogurt",
+              "name": "Yogurt",
+              "nameDe": "Joghurt"
+            }
+          ]
+        },
+        {
+          "line": "007 Flavour · Aromatizer",
+          "format": "cartridge",
+          "products": [
+            {
+              "id": "chef-banana",
+              "name": "Banana",
+              "nameDe": "Banane"
+            },
+            {
+              "id": "chef-blueberry",
+              "name": "Blueberry",
+              "nameDe": "Heidelbeere"
+            },
+            {
+              "id": "chef-chocolate-coffee",
+              "name": "Chocolate Coffee",
+              "nameDe": "Schokolade-Kaffee"
+            },
+            {
+              "id": "chef-cinnamon",
+              "name": "Cinnamon",
+              "nameDe": "Zimt"
+            },
+            {
+              "id": "chef-citronella",
+              "name": "Citronella",
+              "nameDe": "Citronella"
+            },
+            {
+              "id": "chef-green-apple",
+              "name": "Green Apple",
+              "nameDe": "Grüner Apfel"
+            },
+            {
+              "id": "chef-lavender",
+              "name": "Lavender",
+              "nameDe": "Lavendel"
+            },
+            {
+              "id": "chef-mint",
+              "name": "Mint",
+              "nameDe": "Minze"
+            },
+            {
+              "id": "chef-pineapple",
+              "name": "Pineapple",
+              "nameDe": "Ananas"
+            },
+            {
+              "id": "chef-pure-habano-cigar",
+              "name": "Pure Habano Cigar",
+              "nameDe": "Havanna-Zigarre"
+            },
+            {
+              "id": "chef-neutral",
+              "name": "Neutral",
+              "nameDe": "Neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Flavour Blaster",
+      "source": "https://flavourblaster.com/en-eu/products/aromas",
+      "productLines": [
+        {
+          "line": "Aromas",
+          "format": "refill",
+          "volumeMl": 10,
+          "products": [
+            {
+              "id": "fb-bergamot",
+              "name": "Bergamot",
+              "nameDe": "Bergamotte"
+            },
+            {
+              "id": "fb-bubblegum",
+              "name": "Bubblegum",
+              "nameDe": "Bubblegum"
+            },
+            {
+              "id": "fb-cinnamon",
+              "name": "Cinnamon",
+              "nameDe": "Zimt"
+            },
+            {
+              "id": "fb-citrus",
+              "name": "Citrus",
+              "nameDe": "Zitrusmix"
+            },
+            {
+              "id": "fb-coconut",
+              "name": "Coconut",
+              "nameDe": "Kokosnuss"
+            },
+            {
+              "id": "fb-coffee",
+              "name": "Coffee",
+              "nameDe": "Kaffee"
+            },
+            {
+              "id": "fb-elderberry",
+              "name": "Elderberry",
+              "nameDe": "Holunderbeere"
+            },
+            {
+              "id": "fb-garden-mint",
+              "name": "Garden Mint",
+              "nameDe": "Gartenminze"
+            },
+            {
+              "id": "fb-ginger",
+              "name": "Ginger",
+              "nameDe": "Ingwer"
+            },
+            {
+              "id": "fb-grapefruit",
+              "name": "Grapefruit",
+              "nameDe": "Grapefruit"
+            },
+            {
+              "id": "fb-italian-lemon",
+              "name": "Italian Lemon",
+              "nameDe": "Italienische Zitrone"
+            },
+            {
+              "id": "fb-lavender",
+              "name": "Lavender",
+              "nameDe": "Lavendel"
+            },
+            {
+              "id": "fb-lemongrass",
+              "name": "Lemongrass",
+              "nameDe": "Zitronengras"
+            },
+            {
+              "id": "fb-lychee",
+              "name": "Lychee",
+              "nameDe": "Litschi"
+            },
+            {
+              "id": "fb-moon",
+              "name": "Moon",
+              "nameDe": "Moon"
+            },
+            {
+              "id": "fb-mixed-berry",
+              "name": "Mixed Berry",
+              "nameDe": "Beerenmix"
+            },
+            {
+              "id": "fb-nutmeg",
+              "name": "Nutmeg",
+              "nameDe": "Muskatnuss"
+            },
+            {
+              "id": "fb-passionfruit",
+              "name": "Passionfruit",
+              "nameDe": "Maracuja"
+            },
+            {
+              "id": "fb-pineapple",
+              "name": "Pineapple",
+              "nameDe": "Ananas"
+            },
+            {
+              "id": "fb-rose",
+              "name": "Rose",
+              "nameDe": "Rose"
+            },
+            {
+              "id": "fb-rosemary",
+              "name": "Rosemary",
+              "nameDe": "Rosmarin"
+            },
+            {
+              "id": "fb-smoked-cherrywood",
+              "name": "Smoked Cherrywood",
+              "nameDe": "Kirschholzrauch"
+            },
+            {
+              "id": "fb-smoked-oak",
+              "name": "Smoked Oak",
+              "nameDe": "Eichenrauch"
+            },
+            {
+              "id": "fb-strawberry",
+              "name": "Strawberry",
+              "nameDe": "Erdbeere"
+            },
+            {
+              "id": "fb-truffle",
+              "name": "Truffle",
+              "nameDe": "Trüffel"
+            },
+            {
+              "id": "fb-vanilla",
+              "name": "Vanilla",
+              "nameDe": "Vanille"
+            },
+            {
+              "id": "fb-neutral",
+              "name": "Neutral",
+              "nameDe": "Neutral"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
