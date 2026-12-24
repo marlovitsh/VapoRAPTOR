@@ -1,4 +1,13 @@
-# VapoRAPTOR languages
+# VapoRAPTOR
+
+## Community libraries
+
+- [Aromenbibliothek · Aromas by manufacturer](aromas/) · [JSON](aromas/library.json)
+- [Rezeptbibliothek · Recipes by group](recipes/) · [JSON](recipes/library.json)
+
+Use the stable product IDs from the aroma catalogue in recipes. Each recipe can belong to several groups. Only contribute recipes intended for public use.
+
+## Languages
 
 [Download the translation template](https://raw.githubusercontent.com/marlovitsh/VapoRAPTOR/main/languages/VapoRAPTOR-template.json) or try the [Portuguese pack](https://raw.githubusercontent.com/marlovitsh/VapoRAPTOR/main/languages/community/VapoRAPTOR-pt.json).
 
@@ -78,6 +87,6 @@ Quenya uses Latin script and experimental Neo-Quenya terminology for modern cont
 2. Set `language` to a base language code without region or script such as `pt`, `name` to the native name and `direction` to `ltr` or `rtl`.
 3. Translate the English values. Preserve the German lookup keys and the number and order of @ placeholders in each English value. Use plain text. Omit untranslated entries or leave them empty. Do not insert HTML, scripts or font data.
 4. Test both display sizes, dialogs, mixed numeric text and dynamic recipe names. Browser font coverage depends on the operating system. RTL text support is preliminary.
-5. Submit a pull request with `languages/community/VapoRAPTOR-<language>.json`. Include only interface translations. Keep personal data, recipes and device backups private.
+5. Submit a pull request with `languages/community/VapoRAPTOR-<language>.json`. Include only interface translations. Keep personal data, private recipes and device backups out of language packs.
 
 To update a pack, export the template while the pack is active. Existing translations are retained and missing entries are filled with English for editing. Translate them before importing again. The importer counts supplied entries, not linguistic accuracy.
