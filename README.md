@@ -23,7 +23,7 @@ In the simulator, open **Options → Language → +**, check the desired languag
 
 ## Language catalogue
 
-The six built-in languages and 46 installable packs cover 52 language codes. Each pack contains 401 entries. English is the fallback. The new translations are AI-generated drafts checked for import compatibility. Native review and on-device layout testing are pending.
+The six built-in languages and 46 installable packs cover 52 language codes. Each pack contains 470 entries. English is the fallback. The new translations are AI-generated drafts checked for import compatibility. Native review and on-device layout testing are pending.
 
 | Language | Code | Type |
 | --- | --- | --- |
