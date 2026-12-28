@@ -11,7 +11,7 @@ Neutral ist ein Pod, Reinluft ein eigener Kanal. Der Katalog trifft keine Aussag
 
 ## Nach Quelle
 
-### [100%Chef](../aromasources/README.md)
+### [100%Chef](https://100x100chef.com/shop/en/474-aromas)
 
 | Handelsname | Deutsch | Kurz | ID | Format |
 |---|---|---|---|---|
@@ -46,7 +46,7 @@ Neutral ist ein Pod, Reinluft ein eigener Kanal. Der Katalog trifft keine Aussag
 | Whisky | Whisky | Whis | chef-whisky | 10 ml |
 | Yogurt | Joghurt | Jogh | chef-yogurt | 10 ml |
 
-### [Bar46](../aromasources/README.md)
+### [Bar46](https://elaratrading.com/img/cms/Bar46_Catalogue_2026.pdf#page=34)
 
 | Handelsname | Deutsch | Kurz | ID | Format |
 |---|---|---|---|---|
@@ -56,7 +56,7 @@ Neutral ist ein Pod, Reinluft ein eigener Kanal. Der Katalog trifft keine Aussag
 | Strawberry | Erdbeere | Erdb | bar46-strawberry | 10 ml |
 | Vanilla | Vanille | Vani | bar46-vanilla | 10 ml |
 
-### [ExploNova](../aromasources/README.md)
+### [ExploNova](https://www.explonova.com/products/explonova-aroma-oil-5-flavour)
 
 | Handelsname | Deutsch | Kurz | ID | Format |
 |---|---|---|---|---|
@@ -66,7 +66,7 @@ Neutral ist ein Pod, Reinluft ein eigener Kanal. Der Katalog trifft keine Aussag
 | Coffee | Kaffee | Kaff | explonova-coffee | – |
 | Strawberry and Blueberry Mix | Erdbeer-Heidelbeer | ErHe | explonova-strawberry-and-blueberry-mix | – |
 
-### [Flavour Blaster](../aromasources/README.md)
+### [Flavour Blaster](https://flavourblaster.com/en-eu/products/aromas)
 
 | Handelsname | Deutsch | Kurz | ID | Format |
 |---|---|---|---|---|
@@ -98,7 +98,7 @@ Neutral ist ein Pod, Reinluft ein eigener Kanal. Der Katalog trifft keine Aussag
 | Truffle | Trüffel | Trüf | fb-truffle | 10 ml |
 | Vanilla | Vanille | Vani | fb-vanilla | 10 ml |
 
-### [Flavour Blaster USA](../aromasources/README.md)
+### [Flavour Blaster USA](https://flavourblaster.com/en-us/collections/aromas-build-your-pack)
 
 | Handelsname | Deutsch | Kurz | ID | Format |
 |---|---|---|---|---|
