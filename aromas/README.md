@@ -1,6 +1,9 @@
 # Aromenbibliothek
 
-[library.json](library.json) · [Nach Quelle](#nach-quelle) · [Alphabetisch](#alphabetisch) · [Übersicht](../README.md)
+| **Sortierung** | **[Nach Quelle](#nach-quelle)** | **[Alphabetisch](#alphabetisch)** |
+|:---|:---:|:---:|
+
+[library.json](library.json) · [Übersicht](../README.md)
 
 Jeder Eintrag in `aromas` enthält den Handelsnamen `tradeName`, den übersetzten Namen `name`, den Kurznamen `shortname`, die stabile Produkt-ID `id` und den Verweis `source` auf die [Quelle](../aromasources/). Namen und Kürzel sind nach Sprachcode aufgeschlüsselt. Kürzel umfassen bis zu vier Schriftzeichen und sind innerhalb einer Quelle je Sprache eindeutig. Für Rezepte gilt stets die Produkt-ID.
 
