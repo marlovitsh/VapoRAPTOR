@@ -1,1 +1,85 @@
-# Rezeptbibliothek\n\n[library.json](library.json) · [Übersicht](../README.md)\n\nBeispielmischungen für die Simulation. Die Liste `recipes` enthält pro Rezept eine stabile `id`, den übersetzten Namen `name` und unter `groups` die IDs der [Aromagruppen](../recipegroups/). `mix` ordnet bis zu vier [Produkt-IDs](../aromas/) ihre Prozentwerte zu. Zusammen mit der Reinluft `air` ergeben sie 100 %. `flow` bezeichnet den Luftstrom in Prozent, `ms` die Gesamtdauer in Millisekunden.\n\n<a id="citrus-garden"></a>\n\n## Zitrusgarten\n\nItalienische Zitrone 35 % · Rosmarin 15 % · Grapefruit 20 % · Reinluft 30 %\n\n3.5 s · Luftstrom 65 % · Zitrus & Kräuter\n\n<a id="berry-rose"></a>\n\n## Beeren & Rose\n\nBeerenmix 45 % · Rose 10 % · Vanille 15 % · Reinluft 30 %\n\n3 s · Luftstrom 55 % · Blüten & Beeren\n\n<a id="island"></a>\n\n## Inselabend\n\nAnanas 35 % · Kokosnuss 20 % · Maracuja 15 % · Reinluft 30 %\n\n3.5 s · Luftstrom 60 % · Tropisch\n\n<a id="mint-ginger"></a>\n\n## Minze & Ingwer\n\nGartenminze 30 % · Ingwer 15 % · Zitronengras 20 % · Reinluft 35 %\n\n3 s · Luftstrom 60 % · Zitrus & Kräuter\n\n<a id="oak-vanilla"></a>\n\n## Eiche & Vanille\n\nEichenrauch 15 % · Vanille 35 % · Zimt 10 % · Reinluft 40 %\n\n4 s · Luftstrom 60 % · Rauch & Holz\n\n<a id="coffee-toffee"></a>\n\n## Kaffee & Toffee\n\nKaffee 40 % · Karamell-Toffee 20 % · Bourbonvanille 10 % · Reinluft 30 %\n\n3.5 s · Luftstrom 60 % · Dessert\n\n<a id="lychee"></a>\n\n## Litschi & Lavendel\n\nLitschi 45 % · Lavendel 10 % · Reinluft 45 %\n\n3 s · Luftstrom 55 % · Blüten & Beeren / Tropisch\n\n<a id="cherrywood"></a>\n\n## Kirschholz & Kaffee\n\nKirschholzrauch 15 % · Kaffee 35 % · Vanille 15 % · Reinluft 35 %\n\n3.5 s · Luftstrom 65 % · Rauch & Holz / Dessert\n\n<a id="peach"></a>\n\n## Pfirsich & Melone\n\nPfirsich 40 % · Melone 20 % · Reinluft 40 %\n\n3 s · Luftstrom 55 % · Tropisch\n\n<a id="four"></a>\n\n## Vier Jahreszeiten\n\nBergamotte 20 % · Erdbeere 25 % · Gartenminze 10 % · Vanille 10 % · Reinluft 35 %\n\n4 s · Luftstrom 65 % · Blüten & Beeren / Zitrus & Kräuter\n
+# Rezeptbibliothek
+
+[library.json](library.json) · [Übersicht](../README.md)
+
+Beispielmischungen für die Simulation. Die Liste `recipes` enthält pro Rezept eine stabile `id`, den übersetzten Namen `name` und unter `groups` die IDs der [Aromagruppen](../recipegroups/). `mix` ordnet bis zu vier [Produkt-IDs](../aromas/) ihre Prozentwerte zu. Zusammen mit der Reinluft `air` ergeben sie 100 %. `flow` bezeichnet den Luftstrom in Prozent, `ms` die Gesamtdauer in Millisekunden.
+
+<a id="citrus-garden"></a>
+
+## Zitrusgarten
+
+Italienische Zitrone 35 % · Rosmarin 15 % · Grapefruit 20 % · Reinluft 30 %
+
+3.5 s · Luftstrom 65 % · Zitrus & Kräuter
+
+<a id="berry-rose"></a>
+
+## Beeren & Rose
+
+Beerenmix 45 % · Rose 10 % · Vanille 15 % · Reinluft 30 %
+
+3 s · Luftstrom 55 % · Blüten & Beeren
+
+<a id="island"></a>
+
+## Inselabend
+
+Ananas 35 % · Kokosnuss 20 % · Maracuja 15 % · Reinluft 30 %
+
+3.5 s · Luftstrom 60 % · Tropisch
+
+<a id="mint-ginger"></a>
+
+## Minze & Ingwer
+
+Gartenminze 30 % · Ingwer 15 % · Zitronengras 20 % · Reinluft 35 %
+
+3 s · Luftstrom 60 % · Zitrus & Kräuter
+
+<a id="oak-vanilla"></a>
+
+## Eiche & Vanille
+
+Eichenrauch 15 % · Vanille 35 % · Zimt 10 % · Reinluft 40 %
+
+4 s · Luftstrom 60 % · Rauch & Holz
+
+<a id="coffee-toffee"></a>
+
+## Kaffee & Toffee
+
+Kaffee 40 % · Karamell-Toffee 20 % · Bourbonvanille 10 % · Reinluft 30 %
+
+3.5 s · Luftstrom 60 % · Dessert
+
+<a id="lychee"></a>
+
+## Litschi & Lavendel
+
+Litschi 45 % · Lavendel 10 % · Reinluft 45 %
+
+3 s · Luftstrom 55 % · Blüten & Beeren / Tropisch
+
+<a id="cherrywood"></a>
+
+## Kirschholz & Kaffee
+
+Kirschholzrauch 15 % · Kaffee 35 % · Vanille 15 % · Reinluft 35 %
+
+3.5 s · Luftstrom 65 % · Rauch & Holz / Dessert
+
+<a id="peach"></a>
+
+## Pfirsich & Melone
+
+Pfirsich 40 % · Melone 20 % · Reinluft 40 %
+
+3 s · Luftstrom 55 % · Tropisch
+
+<a id="four"></a>
+
+## Vier Jahreszeiten
+
+Bergamotte 20 % · Erdbeere 25 % · Gartenminze 10 % · Vanille 10 % · Reinluft 35 %
+
+4 s · Luftstrom 65 % · Blüten & Beeren / Zitrus & Kräuter
