@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "checked": "2026-12-28",
+  "sources": [
+    {
+      "id": "chef",
+      "name": "100%Chef",
+      "url": "https://100x100chef.com/shop/en/474-aromas"
+    },
+    {
+      "id": "fb",
+      "name": "Flavour Blaster",
+      "url": "https://flavourblaster.com/en-eu/products/aromas"
+    },
+    {
+      "id": "fb-us",
+      "name": "Flavour Blaster USA",
+      "url": "https://flavourblaster.com/en-us/collections/aromas-build-your-pack"
+    },
+    {
+      "id": "explonova",
+      "name": "ExploNova",
+      "url": "https://www.explonova.com/products/explonova-aroma-oil-5-flavour"
+    },
+    {
+      "id": "bar46",
+      "name": "Bar46",
+      "url": "https://elaratrading.com/img/cms/Bar46_Catalogue_2026.pdf#page=34"
+    }
+  ]
+}

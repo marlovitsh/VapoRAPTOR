@@ -2,10 +2,16 @@
 
 ## Community libraries
 
-- [Aromenbibliothek · Aromas by manufacturer](aromas/) · [JSON](aromas/library.json)
-- [Rezeptbibliothek · Recipes by group](recipes/) · [JSON](recipes/library.json)
+| Catalogue | Data | Contents |
+| --- | --- | --- |
+| [Aroma sources](aromasources/) | [JSON](aromasources/library.json) | Product catalogues and links |
+| [Aromas](aromas/) | [JSON](aromas/library.json) | Trade names, translated names and short names |
+| [Recipe groups](recipegroups/) | [JSON](recipegroups/library.json) | Aroma families |
+| [Recipes](recipes/) | [JSON](recipes/library.json) | Mixtures and group references |
 
-Use the stable product IDs from the aroma catalogue in recipes. Each recipe can belong to several groups. Only contribute recipes intended for public use.
+Version 2 uses stable IDs for products, sources and groups. The previous manufacturer hierarchy is now a flat product list. Recipe group references changed from display names to IDs. Keep personal collections on the device.
+
+Names and aroma abbreviations cover all 52 language codes below. Select the language key, falling back to en. Brand names, trade names and identifiers stay unchanged. Translations are drafts. Quenya and Klingon use experimental wording and borrowed terms.
 
 ## Languages
 
