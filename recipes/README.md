@@ -4,82 +4,82 @@
 
 Beispielmischungen für die Simulation. Die Liste `recipes` enthält pro Rezept eine stabile `id`, den übersetzten Namen `name` und unter `groups` die IDs der [Aromagruppen](../recipegroups/). `mix` ordnet bis zu vier [Produkt-IDs](../aromas/) ihre Prozentwerte zu. Zusammen mit der Reinluft `air` ergeben sie 100 %. `flow` bezeichnet den Luftstrom in Prozent, `ms` die Gesamtdauer in Millisekunden.
 
-<a id="berry-rose"></a>
+<a name="berry-rose"></a>
 
 ## Beeren & Rose
 
-Beerenmix 45 % · Rose 10 % · Vanille 15 % · Reinluft 30 %
+**Aromen** Beerenmix 45 % · Rose 10 % · Vanille 15 %<br>
+**Luftbeimengung** 30 % Reinluft · Luftstrom 55 % · Dauer 3 s<br>
+**Rezeptgruppe** Blüten & Beeren
 
-3 s · Luftstrom 55 % · Blüten & Beeren
-
-<a id="oak-vanilla"></a>
+<a name="oak-vanilla"></a>
 
 ## Eiche & Vanille
 
-Eichenrauch 15 % · Vanille 35 % · Zimt 10 % · Reinluft 40 %
+**Aromen** Eichenrauch 15 % · Vanille 35 % · Zimt 10 %<br>
+**Luftbeimengung** 40 % Reinluft · Luftstrom 60 % · Dauer 4 s<br>
+**Rezeptgruppe** Rauch & Holz
 
-4 s · Luftstrom 60 % · Rauch & Holz
-
-<a id="island"></a>
+<a name="island"></a>
 
 ## Inselabend
 
-Ananas 35 % · Kokosnuss 20 % · Maracuja 15 % · Reinluft 30 %
+**Aromen** Ananas 35 % · Kokosnuss 20 % · Maracuja 15 %<br>
+**Luftbeimengung** 30 % Reinluft · Luftstrom 60 % · Dauer 3.5 s<br>
+**Rezeptgruppe** Tropisch
 
-3.5 s · Luftstrom 60 % · Tropisch
-
-<a id="coffee-toffee"></a>
+<a name="coffee-toffee"></a>
 
 ## Kaffee & Toffee
 
-Kaffee 40 % · Karamell-Toffee 20 % · Bourbonvanille 10 % · Reinluft 30 %
+**Aromen** Kaffee 40 % · Karamell-Toffee 20 % · Bourbonvanille 10 %<br>
+**Luftbeimengung** 30 % Reinluft · Luftstrom 60 % · Dauer 3.5 s<br>
+**Rezeptgruppe** Dessert
 
-3.5 s · Luftstrom 60 % · Dessert
-
-<a id="cherrywood"></a>
+<a name="cherrywood"></a>
 
 ## Kirschholz & Kaffee
 
-Kirschholzrauch 15 % · Kaffee 35 % · Vanille 15 % · Reinluft 35 %
+**Aromen** Kirschholzrauch 15 % · Kaffee 35 % · Vanille 15 %<br>
+**Luftbeimengung** 35 % Reinluft · Luftstrom 65 % · Dauer 3.5 s<br>
+**Rezeptgruppen** Rauch & Holz / Dessert
 
-3.5 s · Luftstrom 65 % · Rauch & Holz / Dessert
-
-<a id="lychee"></a>
+<a name="lychee"></a>
 
 ## Litschi & Lavendel
 
-Litschi 45 % · Lavendel 10 % · Reinluft 45 %
+**Aromen** Litschi 45 % · Lavendel 10 %<br>
+**Luftbeimengung** 45 % Reinluft · Luftstrom 55 % · Dauer 3 s<br>
+**Rezeptgruppen** Blüten & Beeren / Tropisch
 
-3 s · Luftstrom 55 % · Blüten & Beeren / Tropisch
-
-<a id="mint-ginger"></a>
+<a name="mint-ginger"></a>
 
 ## Minze & Ingwer
 
-Gartenminze 30 % · Ingwer 15 % · Zitronengras 20 % · Reinluft 35 %
+**Aromen** Gartenminze 30 % · Ingwer 15 % · Zitronengras 20 %<br>
+**Luftbeimengung** 35 % Reinluft · Luftstrom 60 % · Dauer 3 s<br>
+**Rezeptgruppe** Zitrus & Kräuter
 
-3 s · Luftstrom 60 % · Zitrus & Kräuter
-
-<a id="peach"></a>
+<a name="peach"></a>
 
 ## Pfirsich & Melone
 
-Pfirsich 40 % · Melone 20 % · Reinluft 40 %
+**Aromen** Pfirsich 40 % · Melone 20 %<br>
+**Luftbeimengung** 40 % Reinluft · Luftstrom 55 % · Dauer 3 s<br>
+**Rezeptgruppe** Tropisch
 
-3 s · Luftstrom 55 % · Tropisch
-
-<a id="four"></a>
+<a name="four"></a>
 
 ## Vier Jahreszeiten
 
-Bergamotte 20 % · Erdbeere 25 % · Gartenminze 10 % · Vanille 10 % · Reinluft 35 %
+**Aromen** Bergamotte 20 % · Erdbeere 25 % · Gartenminze 10 % · Vanille 10 %<br>
+**Luftbeimengung** 35 % Reinluft · Luftstrom 65 % · Dauer 4 s<br>
+**Rezeptgruppen** Blüten & Beeren / Zitrus & Kräuter
 
-4 s · Luftstrom 65 % · Blüten & Beeren / Zitrus & Kräuter
-
-<a id="citrus-garden"></a>
+<a name="citrus-garden"></a>
 
 ## Zitrusgarten
 
-Italienische Zitrone 35 % · Rosmarin 15 % · Grapefruit 20 % · Reinluft 30 %
-
-3.5 s · Luftstrom 65 % · Zitrus & Kräuter
+**Aromen** Italienische Zitrone 35 % · Rosmarin 15 % · Grapefruit 20 %<br>
+**Luftbeimengung** 30 % Reinluft · Luftstrom 65 % · Dauer 3.5 s<br>
+**Rezeptgruppe** Zitrus & Kräuter
